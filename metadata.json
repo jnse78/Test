@@ -1,0 +1,7 @@
+{
+  "name": "Factory FaultFixer",
+  "description": "A mobile-first application for factory workers to report machine faults with AI-assisted analysis and photo attachments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
